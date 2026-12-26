@@ -3,7 +3,7 @@ let accountEmail = "freelancer@gmail.com"  //let values are able to changed
 var accountPassword = "789446"  //var values are also able to change 
 accountCity = "jaipur"   // System -> by default var.
 let accountState;   // <- Undefined value
-var accounttype = 413
+var accounttype = 414
 
 
 // accountId = 4 // not allowed
