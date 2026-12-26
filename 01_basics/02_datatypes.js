@@ -21,7 +21,7 @@ let state = null
 // boolean -  true or false 
 // null - standalone value 
 // undefined - Variable is delared but the value is not assigned.
-// symbol - usique 
+// symbol - usique
 
 
 // object - 
